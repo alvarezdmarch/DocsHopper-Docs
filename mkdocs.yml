@@ -1,0 +1,41 @@
+site_name: DocsHopper Documentation
+site_description: "DocsHopper is a utility Grasshopper plugin that extracts component metadata directly from your loaded Grasshopper assemblies and generates static documentation websites. Whether you need a lightweight vanilla HTML page or a fully customized MkDocs Material site deployed to GitHub Pages, DocsHopper handles the entire pipeline within the Grasshopper canvas. "
+theme:
+  name: material
+  palette:
+    scheme: default
+    primary: black
+    accent: blue grey
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.sections
+    - toc.follow
+repo_url: https://github.com/alvarezdmarch/DocsHopper
+repo_name: GitHub
+site_author: Marcelo Alvarez - Made with DocsHopper
+
+docs_dir: 'docs'
+
+nav:
+  - Home: index.md
+  - Components:
+      - Customize:
+          - Custom MKDocs: components/CustomMKDocs.md
+          - Create Homepage Section: components/CreateHomepageSection.md
+          - Custom CSS: components/CustomCSS.md
+      - Deploy:
+          - Deploy MkDocs: components/DeployMkDocs.md
+      - Export:
+          - Export JSON: components/ExportJSON.md
+          - Export MkDocs Site: components/ExportMkDocsSite.md
+          - Export DocsHopper: components/ExportDocsHopper.md
+          - Export Advanced HTML/CSS: components/ExportAdvancedHTMLCSS.md
+          - Export Advanced MkDocs Site: components/ExportAdvancedMkDocsSite.md
+          - Export HTML/CSS: components/ExportHTMLCSS.md
+      - Preview:
+          - Preview MkDocs: components/PreviewMkDocs.md
+          - Preview HTML: components/PreviewHTML.md
+      - Util:
+          - DocsHopper Templates: components/DocsHopperTemplates.md
+          - Plugin Reader: components/PluginReader.md
